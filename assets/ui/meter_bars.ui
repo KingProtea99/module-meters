@@ -1,0 +1,53 @@
+# MealKit UI (hand-written): the meters as bars at the bottom left (meters module).
+#   use meters modules/meters/ui/meter_bars.ui
+# View model: meters::BarsVm (modules/meters/view/MetersView.h).
+@format ui 1
+board meter_bars 1920 1080
+  frame bars
+    pos 40 860
+    size 420 hug
+    constraints left bottom
+    visible open
+    layout column
+    gap 10
+    list bars
+    frame bar
+      size fill hug
+      layout column
+      gap 4
+      padding 10 14
+      fill #000000A0
+      radius 10
+      frame head
+        size fill hug
+        layout row
+        gap 12
+        text title
+          size fill hug
+          content {title}
+          fontSize 20
+          color #FFFFFF
+          when {low} color #FF8A80
+        end
+        text amount
+          content {amount}
+          fontSize 18
+          color #FFFFFFB0
+        end
+      end
+      frame track
+        size fill 10
+        fill #FFFFFF22
+        radius 5
+        clip
+        frame fill
+          size fill fill
+          widthRatio ratio
+          fill #8EE59B
+          radius 5
+          when {low} fill #FF8A80
+        end
+      end
+    end
+  end
+end

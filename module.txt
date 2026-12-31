@@ -1,0 +1,15 @@
+# MealKit source module (docs/MODULES.md in the engine). Read by the engine build and tools\module.ps1.
+@format module 1
+name meters
+version 0.1.0
+engine 0.9.74
+title Meters
+summary Stamina, hunger, mana and other bars that drain, refill and run out
+category characters
+features Meters written as text, no code | Drains or refills over time | Low, empty and full events | Slows movement when empty | Ready-made bars
+summary.ko 줄고 차오르고 바닥나는 스태미나, 허기, 마나 같은 게이지
+features.ko 코드 없이 글로 쓰는 게이지 | 시간에 따라 줄거나 차오름 | 부족, 바닥, 가득 이벤트 | 바닥나면 느려짐 | 바로 쓰는 게이지 막대
+tags gameplay stamina hunger mana survival ui
+icon health
+requires sim 0.1
+with health effects

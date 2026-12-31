@@ -1,0 +1,20 @@
+# Example meters: copy to your project's assets/meter/ and edit. (Kept under docs/ so a game does not read it by itself.)
+@format meter 1
+
+meter stamina
+  title Stamina
+  change 15
+  delay 1
+  low 25
+
+meter hunger
+  title Food
+  change -0.5
+  low 20
+  slow 0.6
+
+meter mana
+  title Mana
+  max 50
+  start 0
+  change 2
