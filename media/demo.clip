@@ -1,0 +1,22 @@
+crop 60 490
+lossy 80
+move 380 450 0
+record
+wait 1
+move 769 110 .5
+click
+wait .5
+click
+wait .5
+click
+wait 1.4
+move 769 140 .4
+click
+wait .5
+click
+wait .5
+click
+wait 4.5
+move 769 170 .5
+click
+wait 2.5
