@@ -2,9 +2,9 @@
 
 Stamina, hunger, mana, breath: bars that drain or refill by themselves, are spent by actions, and tell your game when they run low or out.
 
-- Version 0.1.0, engine 0.9.74 or later, requires the `sim` engine module
+- Version 0.1.1, engine 0.9.74 or later, requires the `sim` engine module
 - State: `meters::Levels`
-- Code: `sim/Meters.h` (rules), `sim/MeterSystem.cpp` (registered system), `view/MetersView.h` (bars)
+- Code: `sim/Meters.h` (rules), `sim/MeterSystem.cpp` (registered system), `view/MetersView.h` (bars), `editor/Demo.cpp` (demo in the editor)
 
 ## Adding
 
